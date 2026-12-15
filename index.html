@@ -1,118 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="帥帥哥咖啡坊，提供咖啡、甜點與自在放鬆的空間。">
-  <title>帥帥哥咖啡坊｜一杯咖啡的美好時光</title>
-  <style>
-    :root {
-      --coffee: #5b3826;
-      --cream: #f7f1e8;
-      --tan: #d9bd9c;
-      --ink: #332820;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; color: var(--ink); font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
-    a { color: inherit; text-decoration: none; }
-    header {
-      position: sticky; top: 0; z-index: 10; background: rgba(247,241,232,.96);
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 14px 7%; border-bottom: 1px solid #e8ddcf;
-    }
-    .brand { font-size: 1.25rem; font-weight: 800; color: var(--coffee); letter-spacing: .06em; }
-    nav { display: flex; gap: 22px; font-size: .95rem; }
-    nav a:hover { color: #a36b43; }
-    .hero {
-      min-height: 570px; display: grid; place-items: center; text-align: center; color: white;
-      padding: 70px 20px;
-      background: linear-gradient(rgba(30,20,14,.48), rgba(30,20,14,.58)),
-        url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85") center/cover;
-    }
-    .hero h1 { font-size: clamp(2.3rem, 6vw, 4.6rem); margin: 0 0 12px; letter-spacing: .08em; }
-    .hero p { font-size: 1.15rem; margin: 0 0 28px; }
-    .button { display: inline-block; background: var(--tan); color: #352316; padding: 11px 26px; border-radius: 3px; font-weight: 700; }
-    section { padding: 76px 7%; }
-    .section-title { text-align: center; color: var(--coffee); font-size: 2rem; margin: 0 0 12px; }
-    .section-lead { text-align: center; margin: 0 auto 38px; color: #77695e; }
-    .about { max-width: 850px; margin: auto; text-align: center; }
-    .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 1050px; margin: auto; }
-    .menu-card { background: white; border: 1px solid #eee4d8; padding: 26px; text-align: center; border-radius: 8px; }
-    .menu-card .symbol { font-size: 2rem; }
-    .menu-card h3 { color: var(--coffee); margin: 8px 0; }
-    .menu-card p { color: #75675c; margin: 0; }
-    .contact { background: var(--cream); text-align: center; }
-    .contact p { margin: 8px 0; }
-    footer { background: #35251c; color: #eee1d3; text-align: center; padding: 24px 15px; font-size: .9rem; }
-    @media (max-width: 700px) {
-      header { align-items: flex-start; flex-direction: column; gap: 8px; }
-      nav { flex-wrap: wrap; gap: 12px 18px; }
-      .hero { min-height: 470px; }
-      .menu-grid { grid-template-columns: 1fr; }
-      section { padding: 58px 6%; }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <a class="brand" href="#">帥帥哥咖啡坊</a>
-    <nav aria-label="主要導覽">
-      <a href="#about">關於我們</a>
-      <a href="#menu">咖啡選單</a>
-      <a href="#contact">聯絡我們</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div>
-        <h1>一杯咖啡的美好時光</h1>
-        <p>慢下腳步，品味生活中的每一份香醇。</p>
-        <a class="button" href="#menu">看看我們的咖啡</a>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="about">
-        <h2 class="section-title">關於我們</h2>
-        <p class="section-lead">一處讓人放鬆、享受咖啡香氣的小天地</p>
-        <p>帥帥哥咖啡坊希望用一杯好咖啡，為忙碌的日常帶來片刻悠閒。
-          無論是獨自閱讀、朋友聚會，或只是想休息一下，都歡迎來坐坐。</p>
-      </div>
-    </section>
-
-    <section id="menu" style="background:#fbf8f3">
-      <h2 class="section-title">人氣推薦</h2>
-      <p class="section-lead">簡單選品，享受咖啡與甜點的好滋味</p>
-      <div class="menu-grid">
-        <article class="menu-card">
-          <div class="symbol">☕</div>
-          <h3>經典美式</h3>
-          <p>清爽醇厚，展現咖啡原味。</p>
-        </article>
-        <article class="menu-card">
-          <div class="symbol">🥛</div>
-          <h3>香濃拿鐵</h3>
-          <p>咖啡與牛奶交織的柔順風味。</p>
-        </article>
-        <article class="menu-card">
-          <div class="symbol">🍰</div>
-          <h3>每日甜點</h3>
-          <p>搭配咖啡，享受午後好時光。</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <h2 class="section-title">歡迎來店</h2>
-      <p>📍 地址：請填入咖啡坊地址</p>
-      <p>🕒 營業時間：請填入營業時間</p>
-      <p>☎️ 電話：請填入聯絡電話</p>
-      <p>📘 Facebook／Instagram：請填入社群連結</p>
-    </section>
-  </main>
-
-  <footer>© 2026 帥帥哥咖啡坊｜Coffee & Good Moments</footer>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#30231d"><meta name="description" content="帥帥哥咖啡坊｜以一杯好咖啡，收藏日常的美好時光。"><title>帥帥哥咖啡坊｜Coffee & Slow Moments</title><link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+:root{--espresso:#30231d;--coffee:#694735;--caramel:#b98253;--cream:#f6f0e7;--paper:#fffdf9;--muted:#786c61;--line:#e8ddd0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--espresso);font-family:system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.75}a{color:inherit;text-decoration:none}.wrap{width:min(1140px,90%);margin:auto}.topbar{background:var(--espresso);color:#f5eadd;text-align:center;font-size:.78rem;letter-spacing:.12em;padding:7px}header{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em;color:var(--coffee)}.brand img{width:49px;height:49px}.brand small{display:block;font-size:.58rem;letter-spacing:.19em;color:var(--muted);font-weight:600}nav{display:flex;gap:30px;font-size:.9rem}nav a:hover{color:var(--caramel)}.nav-cta,.btn{display:inline-flex;background:var(--coffee);color:white;padding:11px 21px;border-radius:2px;font-size:.88rem;letter-spacing:.06em}.nav-cta:hover,.btn:hover{background:var(--espresso)}.hero{min-height:650px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(27,19,15,.78),rgba(27,19,15,.38) 58%,rgba(27,19,15,.08)),url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=88') center/cover}.hero-content{padding:100px 0;max-width:650px}.eyebrow,.kicker{font-size:.75rem;letter-spacing:.24em;color:#d7a879;font-weight:700}h1{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(2.8rem,6.5vw,5.4rem);line-height:1.18;font-weight:500;margin:18px 0} .hero p{font-size:1.05rem;color:#f4e9de;max-width:470px;margin:0 0 30px}.hero .btn{background:#d2a77d;color:#2e211a;padding:14px 26px}section{padding:92px 0}.section-head{text-align:center;margin:0 auto 44px;max-width:650px}h2{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(2rem,4vw,3rem);font-weight:500;margin:9px 0 12px;color:var(--coffee)}.section-head p{color:var(--muted);margin:0}.story{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}.story-photo{position:relative}.story-photo img{width:100%;height:480px;object-fit:cover}.story-photo:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #c9a17c;z-index:-1}.story-copy p{color:var(--muted);margin:18px 0 26px}.signature{font-family:Georgia,serif;color:var(--caramel);font-style:italic;font-size:1.2rem}.menu-section{background:var(--cream)}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.menu-card{background:var(--paper);box-shadow:0 8px 28px rgba(48,35,29,.06);overflow:hidden}.menu-card img{width:100%;height:225px;object-fit:cover;transition:transform .5s}.menu-card:hover img{transform:scale(1.04)}.menu-info{padding:22px 23px 24px}.menu-title{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.menu-title h3{margin:0;color:var(--coffee);font-size:1.1rem}.price{color:var(--caramel);font-weight:800;white-space:nowrap}.menu-info p{margin:8px 0 0;color:var(--muted);font-size:.9rem}.menu-note{text-align:center;color:var(--muted);font-size:.78rem;margin-top:25px}.quote{background:var(--espresso);color:#f7eee5;text-align:center;padding:78px 20px}.quote p{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.6;max-width:800px;margin:0 auto 12px}.quote span{font-size:.75rem;letter-spacing:.2em;color:#d4ad88}.visit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}.visit-details{background:var(--cream);padding:38px}.visit-details h3{font-family:Georgia,"Noto Serif TC",serif;font-size:1.6rem;color:var(--coffee);margin:0 0 22px}.detail{padding:14px 0;border-bottom:1px solid var(--line)}.detail strong{display:block;color:var(--coffee);font-size:.85rem}.detail span{color:var(--muted);font-size:.94rem}.map-box{min-height:390px;background:#e9e1d6;display:grid;place-items:center;text-align:center;padding:30px;overflow:hidden}.map-box iframe{width:100%;height:100%;min-height:390px;border:0}.map-placeholder{max-width:360px;color:var(--muted)}.map-placeholder b{display:block;color:var(--coffee);font-size:1.1rem}footer{background:#241a15;color:#d9c9b9;padding:28px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:.82rem}.footer-brand{font-weight:800;letter-spacing:.1em;color:#fff}@media(max-width:800px){.nav{height:auto;min-height:76px;flex-wrap:wrap;padding:12px 0}nav{order:3;width:100%;justify-content:space-between;gap:12px;font-size:.82rem;padding-bottom:7px}.hero{min-height:570px}.story,.visit-grid{grid-template-columns:1fr;gap:38px}.story-photo{margin-right:15px}.story-photo img{height:350px}.menu-grid{grid-template-columns:1fr 1fr}section{padding:70px 0}}@media(max-width:540px){.brand img{width:42px;height:42px}.brand{font-size:.95rem}.nav-cta{padding:9px 13px;font-size:.76rem}.hero{min-height:520px}.hero-content{padding:75px 0}.menu-grid{grid-template-columns:1fr}.menu-card img{height:230px}.visit-details{padding:26px}.footer-inner{flex-direction:column;text-align:center}}
+</style></head><body>
+<div class="topbar">GOOD COFFEE · GOOD MOOD · GOOD DAY</div><header><div class="wrap nav"><a class="brand" href="#home"><img src="logo.svg" alt="咖啡坊標誌"><span>帥帥哥咖啡坊<small>COFFEE & SLOW MOMENTS</small></span></a><nav><a href="#about">品牌故事</a><a href="#menu">咖啡選單</a><a href="#visit">來店資訊</a></nav><a class="nav-cta" href="#visit">找到我們</a></div></header>
+<main><section class="hero" id="home"><div class="wrap"><div class="hero-content"><div class="eyebrow">A little pause in your day</div><h1>把日子過慢一點，<br>讓咖啡香陪伴你。</h1><p>一杯用心沖煮的咖啡，一段自在舒服的時光。歡迎來到帥帥哥咖啡坊。</p><a class="btn" href="#menu">探索咖啡選單　→</a></div></div></section>
+<section id="about"><div class="wrap story"><div class="story-photo"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1100&q=85" alt="咖啡師準備咖啡" loading="lazy"></div><div class="story-copy"><div class="kicker">OUR STORY</div><h2>一杯咖啡，<br>一份生活的溫度。</h2><p>我們相信，咖啡不只是提神的飲品，更是日常裡值得珍惜的小小儀式。從第一口香氣，到與朋友相聚的笑聲，希望這裡能成為你放慢步調、享受片刻美好的地方。</p><div class="signature">Brewed with warmth.</div></div></div></section>
+<section class="menu-section" id="menu"><div class="wrap"><div class="section-head"><div class="kicker">OUR MENU</div><h2>店長推薦</h2><p>從經典咖啡到午後甜點，挑一份今天喜歡的味道。</p></div><div class="menu-grid">
+<article class="menu-card"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=900&q=85" alt="美式咖啡" loading="lazy"><div class="menu-info"><div class="menu-title"><h3>經典美式</h3><span class="price">NT$ 100</span></div><p>純粹咖啡香，清爽順口。</p></div></article>
+<article class="menu-card"><img src="https://images.unsplash.com/photo-1461418559055-6f020c5a91e7?auto=format&fit=crop&w=900&q=85" alt="拿鐵咖啡" loading="lazy"><div class="menu-info"><div class="menu-title"><h3>香醇拿鐵</h3><span class="price">NT$ 130</span></div><p>濃縮咖啡與綿密牛奶的溫柔融合。</p></div></article>
+<article class="menu-card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="巧克力蛋糕" loading="lazy"><div class="menu-info"><div class="menu-title"><h3>每日手作甜點</h3><span class="price">NT$ 150</span></div><p>每日限量供應，為午後加一點甜。</p></div></article></div><p class="menu-note">※ 以上為網站示範品項與價格，正式上線前請依實際菜單修改。</p></div></section>
+<div class="quote"><p>「生活的美好，有時候只需要一杯咖啡的時間。」</p><span>TAKE A BREATH · ENJOY THE MOMENT</span></div>
+<section id="visit"><div class="wrap"><div class="section-head"><div class="kicker">COME VISIT US</div><h2>來店坐坐</h2><p>期待與你分享一杯好咖啡。</p></div><div class="visit-grid"><div class="visit-details"><h3>帥帥哥咖啡坊</h3><div class="detail"><strong>店址 ADDRESS</strong><span id="addressText">請填入咖啡坊完整地址</span></div><div class="detail"><strong>營業時間 OPENING HOURS</strong><span>請填入營業時間</span></div><div class="detail"><strong>聯絡電話 PHONE</strong><span>請填入聯絡電話</span></div><div class="detail"><strong>社群 SOCIAL</strong><span>請填入 Facebook／Instagram 連結</span></div></div><div class="map-box" id="mapBox"><div class="map-placeholder"><b>Google 地圖位置</b><p>提供實際店址後，即可在這裡顯示店面地圖與導航。</p><code>index.html → shopAddress</code></div></div></div></div></section></main>
+<footer><div class="wrap footer-inner"><div><div class="footer-brand">帥帥哥咖啡坊</div><div>一杯咖啡的美好時光</div></div><div>© <span id="year">2026</span> 帥帥哥咖啡坊. All rights reserved.</div><a href="#home">回到首頁 ↑</a></div></footer>
+<script>
+// 請填入咖啡坊完整地址，Google 地圖便會自動顯示。
+const shopAddress = "";
+if(shopAddress.trim()){document.getElementById("addressText").textContent=shopAddress;const map=document.createElement("iframe");map.title="帥帥哥咖啡坊 Google 地圖";map.loading="lazy";map.referrerPolicy="no-referrer-when-downgrade";map.src="https://www.google.com/maps?q="+encodeURIComponent(shopAddress)+"&output=embed";document.getElementById("mapBox").replaceChildren(map)}document.getElementById("year").textContent=new Date().getFullYear();
+</script></body></html>
